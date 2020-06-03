@@ -29,7 +29,7 @@ Set a layout file id of item.
 
 #### `setLayoutManager(layoutManager)` [Required]
 Set a layout manager of RecyclerView.  
-It is optional if layout manager is already set.
+It is optional if the layout manager is already set.
 
 #### `setItems(items)`
 Set an initial item list.  
