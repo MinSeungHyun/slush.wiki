@@ -22,7 +22,7 @@ listEditor.addItem(Book("New Book"))
 `Slush.SingleTypeAdapter<ITEM>()`  
 `ITEM` is your item type.
 
-## Methods
+## Options
 
 #### `setItemLayout(layoutId)` [Required]  
 Set a layout file id of item.
@@ -40,5 +40,5 @@ Similar to RecyclerView.Adapter's onBindViewHolder.
 Set an initial item list.  
 Type of parameter items is `List<ITEM>`
 
-
-
+#### `onItemClick { clickedView, position -> }
+Called when item is clicked.
