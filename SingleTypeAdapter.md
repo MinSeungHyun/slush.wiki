@@ -24,15 +24,16 @@ listEditor.addItem(Book("New Book"))
 
 ## Methods
 
-### setItemLayout(layoutId) [Required]  
+#### `setItemLayout(layoutId)` [Required]  
 Set a layout file id of item.
 
-### setLayoutManager(layoutManager) [Required]
+#### `setLayoutManager(layoutManager)` [Required]
 Set a layout manager of RecyclerView.  
 It is optional if layout manager is already set.
 
-### setItems(items)
+#### `setItems(items)`
 Set an initial item list.  
 Type of parameter items is `List<ITEM>`
 
-### onBind { view, book -> }
+#### `onBind { view, item -> }`
+
