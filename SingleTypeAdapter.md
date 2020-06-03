@@ -18,6 +18,11 @@ val listEditor = Slush.SingleTypeAdapter<Book>()
 listEditor.addItem(Book("New Book"))
 ```
 
+`SingleTypeAdapter` follow three steps below, 
+1. Create
+2. Set options
+3. Apply
+
 ## Create
 `Slush.SingleTypeAdapter<ITEM>()`  
 `ITEM` is your item type.
@@ -42,3 +47,5 @@ Type of parameter items is `List<ITEM>`
 
 #### `onItemClick { clickedView, position -> }`
 Called when item is clicked.
+
+## Apply
