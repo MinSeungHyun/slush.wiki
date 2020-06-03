@@ -33,7 +33,7 @@ listEditor.addItem(Book("New Book"))
 Set a layout file id of item.
 
 #### `setLayoutManager(layoutManager)` [Required]
-Set a layout manager of RecyclerView.  
+Set a layout manager of recycler view.  
 It is optional if the layout manager is already set.
 
 #### `onBind { view, item -> }` [Required]
