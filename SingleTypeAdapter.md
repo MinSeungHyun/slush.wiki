@@ -24,10 +24,10 @@ listEditor.addItem(Book("New Book"))
 
 ## Methods
 
-### setItemLayout(int layoutId) [Required]
+### setItemLayout(layoutId) [Required]
 Set layout file id of item.
 
-### setLayoutManager(RecyclerView.LayoutManager layoutManager) [Required]
+### setLayoutManager(layoutManager) [Required]
 Set layout manager of RecyclerView.  
 It is optional if layout manager is already set.
 
