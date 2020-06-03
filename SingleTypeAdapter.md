@@ -1,4 +1,4 @@
-`Slush.SingleTypeAdapter` is for RecyclerView with single view type.
+`Slush.SingleTypeAdapter` is for recycler view with single view type.
 
 ## Example
 ```kotlin
@@ -49,3 +49,5 @@ Type of parameter items is `List<ITEM>`
 Called when item is clicked.
 
 ## Apply
+#### `into(recyclerView)`
+Apply to recycler view.
