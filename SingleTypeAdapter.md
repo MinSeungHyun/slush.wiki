@@ -40,5 +40,5 @@ Similar to RecyclerView.Adapter's onBindViewHolder.
 Set an initial item list.  
 Type of parameter items is `List<ITEM>`
 
-#### `onItemClick { clickedView, position -> }
+#### `onItemClick { clickedView, position -> }`
 Called when item is clicked.
