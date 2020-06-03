@@ -24,7 +24,7 @@ listEditor.addItem(Book("New Book"))
 3. Apply
 
 ## Create
-`Slush.SingleTypeAdapter<ITEM>()`  
+#### `Slush.SingleTypeAdapter<ITEM>()`  
 `ITEM` is your item type.
 
 ## Options
