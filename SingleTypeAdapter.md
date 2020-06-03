@@ -53,4 +53,4 @@ Called when item is clicked.
 Apply to recycler view.
 
 #### `getItemListEditor()`
-Returns ItemListEditor which allows us to modify the item list.
+Returns [ItemListEditor](https://github.com/MinSeungHyun/slush/wiki/ItemListEditor) which allows us to modify the item list.
