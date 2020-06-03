@@ -24,7 +24,7 @@ listEditor.addItem(Book("New Book"))
 
 ## Methods
 
-### setItemLayout(layoutId) [Required]
+### setItemLayout(layoutId) [Required]  
 Set a layout file id of item.
 
 ### setLayoutManager(layoutManager) [Required]
@@ -35,4 +35,4 @@ It is optional if layout manager is already set.
 Set an initial item list.  
 Type of parameter items is `List<ITEM>`
 
-### onBind { }
+### onBind { view, book -> }
