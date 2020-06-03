@@ -51,3 +51,6 @@ Called when item is clicked.
 ## Apply
 #### `into(recyclerView)`
 Apply to recycler view.
+
+#### `getItemListEditor()`
+Returns ItemListEditor which allows us to modify the item list.
