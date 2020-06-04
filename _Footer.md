@@ -1,0 +1,1 @@
+[Go To Home](https://github.com/MinSeungHyun/slush/wiki)
