@@ -36,7 +36,7 @@ Set a layout file id of item.
 Set a layout manager of recycler view.  
 It is optional if the layout manager is already set.
 
-#### `onBind { view, item -> }` [Required]
+#### `onBind { view, item -> }` or `onBindData<ViewDataBinding> { binding, item -> } ` [Required]
 Similar to RecyclerView.Adapter's onBindViewHolder.  
 `view` is the item view.  
 `item`'s type is `ITEM`.
