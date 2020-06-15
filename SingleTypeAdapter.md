@@ -48,6 +48,9 @@ Parameter items's type is `List<ITEM>`
 #### `onItemClick { clickedView, position -> }`
 Called when item is clicked.
 
+#### `setDiffCallback(diffCallback)`
+
+
 ## Apply
 #### `into(recyclerView)`
 Apply to recycler view.
