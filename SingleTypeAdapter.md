@@ -38,8 +38,13 @@ It is optional if the layout manager is already set.
 
 #### `onBind { view, item -> }` or `onBindData<ViewDataBinding> { binding, item -> } ` [Required]
 Similar to RecyclerView.Adapter's onBindViewHolder.  
+
+##### `onBind`
 `view` is the item view.  
 `item`'s type is `ITEM`.
+
+##### `onBindData`
+`binding` is 
 
 #### `setItems(items)`
 Set an initial item list.  
