@@ -1,6 +1,6 @@
 ItemListEditor allows us to modify the item list of recycler view.
 
-## Definitions
+## Definition
 ```kotlin
 interface ItemListEditor<ITEM> {
     fun addItem(item: ITEM)
