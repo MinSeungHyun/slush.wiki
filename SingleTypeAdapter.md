@@ -57,7 +57,8 @@ Called when item is clicked.
 
 #### `setDiffCallback(diffCallback)`
 Set a [DiffCallback](https://developer.android.com/reference/androidx/leanback/widget/DiffCallback) for recycler view.  
-DiffCallback is used when you call `changeAll` method in `ItemListEditor`.
+DiffCallback is used when you call `changeAll` method in `ItemListEditor`.  
+You can also use [`BasicDiffCallback`](https://github.com/MinSeungHyun/slush/wiki/BasicDiffCallback).
 
 ## Apply
 #### `into(recyclerView)`
