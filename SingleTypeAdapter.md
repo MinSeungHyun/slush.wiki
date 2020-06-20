@@ -12,6 +12,7 @@ val listEditor = Slush.SingleTypeAdapter<Book>()
     .onItemClick { clickedView, position ->
         Log.d(TAG, "Clicked: $position")
     }
+    .setDiffCallback(BasicDiffCallback())
     .into(recyclerView)
     .itemListEditor
 
