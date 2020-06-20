@@ -44,7 +44,8 @@ Similar to RecyclerView.Adapter's onBindViewHolder.
 `item`'s type is `ITEM`.
 
 **onBindData**  
-`binding` is your generated binding class passed by generic.  
+In kotlin, `binding`'s type is your [generated binding class](https://developer.android.com/topic/libraries/data-binding/generated-binding) passed by generic.  
+In java, `binding`'s type is `ViewDataBinding` so that you need to cast it to your binding class.  
 `item`'s type is `ITEM`.
 
 #### `setItems(items)`
