@@ -7,3 +7,4 @@ Welcome to the slush wiki!
 
 ### Utils
 [ItemListEditor](https://github.com/MinSeungHyun/slush/wiki/ItemListEditor)
+[BasicDiffCallback](https://github.com/MinSeungHyun/slush/wiki/BasicDiffCallback)
